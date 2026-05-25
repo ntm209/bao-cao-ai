@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Báo cáo: Ứng dụng công cụ AI tạo sinh để hỗ trợ sáng tạo nội dung số - Ngô Tuấn Minh - VJU">
+    <title>Báo Cáo: Ứng Dụng AI Tạo Sinh Trong Sáng Tạo Nội Dung | Ngô Tuấn Minh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">AI<span class="accent">Create</span></span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active">Trang chủ</a>
+                <a href="#overview" class="nav-link">Tổng quan</a>
+                <a href="#tools" class="nav-link">Công cụ AI</a>
+                <a href="#process" class="nav-link">Quá trình</a>
+                <a href="#comparison" class="nav-link">So sánh</a>
+                <a href="#analysis" class="nav-link">Phân tích</a>
+                <a href="#conclusion" class="nav-link">Kết luận</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="badge-dot"></span>
+                Khoa FATE — Trường Đại học Việt Nhật (VJU)
+            </div>
+            <h1 class="hero-title animate-fade-in-up">
+                Ứng Dụng
+                <span class="gradient-text">AI Tạo Sinh</span>
+                Trong Sáng Tạo Nội Dung Số
+            </h1>
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                Khai thác sức mạnh của <em>3 công cụ AI</em> — từ tạo văn bản, tạo hình ảnh đến hỗ trợ thiết kế — để xây dựng một Infographic hoàn chỉnh về chủ đề <em>"AI trong Giáo dục"</em>.
+            </p>
+            <div class="hero-meta animate-fade-in-up delay-2">
+                <div class="meta-item">
+                    <span class="meta-icon">👤</span>
+                    <div>
+                        <span class="meta-label">Sinh viên</span>
+                        <span class="meta-value">Ngô Tuấn Minh</span>
+                    </div>
+                </div>
+                <div class="meta-divider"></div>
+                <div class="meta-item">
+                    <span class="meta-icon">🏫</span>
+                    <div>
+                        <span class="meta-label">Trường</span>
+                        <span class="meta-value">Đại học Việt Nhật (VJU)</span>
+                    </div>
+                </div>
+                <div class="meta-divider"></div>
+                <div class="meta-item">
+                    <span class="meta-icon">🎨</span>
+                    <div>
+                        <span class="meta-label">Dự án</span>
+                        <span class="meta-value">Infographic AI & Giáo dục</span>
+                    </div>
+                </div>
+            </div>
+            <a href="#tools" class="hero-cta animate-fade-in-up delay-3">
+                <span>Khám Phá Ngay</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+        </div>
+        <div class="hero-image animate-fade-in delay-2">
+            <img src="images/hero.png" alt="AI Creative Content">
+            <div class="hero-image-glow"></div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            <span>Cuộn xuống</span>
+        </div>
+    </section>
+    <!-- Overview Section -->
+    <section class="section" id="overview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📌 Tổng quan</span>
+                <h2 class="section-title">Giới Thiệu <span class="gradient-text">Dự Án</span></h2>
+                <p class="section-desc">Sử dụng AI tạo sinh để xây dựng Infographic chuyên nghiệp về chủ đề "Trí tuệ nhân tạo trong Giáo dục".</p>
+            </div>
+            <div class="overview-grid">
+                <div class="overview-card glass-card">
+                    <div class="overview-icon">🎯</div>
+                    <h3>Mục tiêu</h3>
+                    <p>Thành thạo sử dụng các công cụ AI tạo sinh để hỗ trợ quá trình sáng tạo nội dung số, kết hợp hài hòa giữa AI và đóng góp cá nhân.</p>
+                </div>
+                <div class="overview-card glass-card">
+                    <div class="overview-icon">🎨</div>
+                    <h3>Sản phẩm</h3>
+                    <p>Một Infographic hoàn chỉnh về "AI trong Giáo dục" — được tạo bởi sự kết hợp của 3 công cụ AI tạo sinh khác nhau.</p>
+                </div>
+                <div class="overview-card glass-card">
+                    <div class="overview-icon">🛠️</div>
+                    <h3>Công cụ sử dụng</h3>
+                    <p><strong>Google Gemini</strong> (tạo văn bản), <strong>DALL-E 3</strong> (tạo hình ảnh), <strong>Canva AI</strong> (hỗ trợ thiết kế) — 3/3 nhóm công cụ yêu cầu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- AI Tools Section -->
+    <section class="section section-dark" id="tools">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🤖 Phần 1</span>
+                <h2 class="section-title">3 Công Cụ <span class="gradient-text">AI Tạo Sinh</span></h2>
+                <p class="section-desc">Chi tiết cách sử dụng từng công cụ AI, các prompt đã dùng và kết quả nhận được.</p>
+            </div>
+            <!-- Tool 1: Google Gemini -->
+            <div class="tool-section">
+                <div class="tool-card glass-card">
+                    <div class="tool-header-row">
+                        <div class="tool-icon-wrapper gemini-bg">
+                            <span>💬</span>
+                        </div>
+                        <div>
+                            <div class="tool-badge gemini">Công cụ AI tạo văn bản</div>
+                            <h3>Google Gemini</h3>
+                        </div>
+                        <div class="tool-number-bg">01</div>
+                    </div>
+                    <div class="tool-body">
+                        <div class="tool-image-col">
+                            <img src="images/text_gen.png" alt="Google Gemini">
+                        </div>
+                        <div class="tool-info-col">
+                            <h4>Mục đích sử dụng</h4>
+                            <p>Nghiên cứu nội dung, tạo dàn ý Infographic, viết tiêu đề và mô tả ngắn gọn cho từng phần.</p>
+                            <h4>Prompt đã sử dụng</h4>
+                            <div class="prompt-block">
+                                <div class="prompt-item-box">
+                                    <span class="prompt-label">Prompt 1:</span>
+                                    <code>"Với vai trò chuyên gia giáo dục, hãy liệt kê 5 ứng dụng quan trọng nhất của AI trong giáo dục hiện đại. Mỗi ứng dụng gồm: tiêu đề ngắn (dưới 5 từ), mô tả 1-2 câu, và một số liệu thống kê minh họa."</code>
+                                </div>
+                                <div class="prompt-item-box">
+                                    <span class="prompt-label">Prompt 2:</span>
+                                    <code>"Hãy viết một đoạn mở đầu hấp dẫn (50-70 từ) cho infographic về 'AI trong Giáo dục', nhấn mạnh tầm quan trọng và xu hướng tương lai."</code>
+                                </div>
+                                <div class="prompt-item-box">
+                                    <span class="prompt-label">Prompt 3:</span>
+                                    <code>"Tạo 3 câu trích dẫn (quote) ấn tượng về AI và giáo dục, mỗi câu dưới 15 từ, phù hợp để đặt trên infographic."</code>
+                                </div>
+                            </div>
+                            <h4>Cách chỉnh sửa</h4>
+                            <p>Tôi đã chỉnh sửa khoảng <strong>40%</strong> nội dung Gemini tạo ra: rút gọn các mô tả dài, thay thế số liệu bằng nguồn đáng tin cậy hơn, và viết lại tiêu đề cho phù hợp với phong cách thiết kế.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Tool 2: DALL-E 3 -->
+            <div class="tool-section">
+                <div class="tool-card glass-card">
+                    <div class="tool-header-row">
+                        <div class="tool-icon-wrapper dalle-bg">
+                            <span>🎨</span>
+                        </div>
+                        <div>
+                            <div class="tool-badge dalle">Công cụ AI tạo hình ảnh</div>
+                            <h3>DALL-E 3 (qua ChatGPT)</h3>
+                        </div>
+                        <div class="tool-number-bg">02</div>
+                    </div>
+                    <div class="tool-body">
+                        <div class="tool-image-col">
+                            <img src="images/image_gen.png" alt="DALL-E 3">
+                        </div>
+                        <div class="tool-info-col">
+                            <h4>Mục đích sử dụng</h4>
+                            <p>Tạo các hình ảnh minh họa icon-style và hình nền cho infographic, đảm bảo phong cách đồng nhất.</p>
+                            <h4>Prompt đã sử dụng</h4>
+                            <div class="prompt-block">
+                                <div class="prompt-item-box">
+                                    <span class="prompt-label">Prompt 1:</span>
+                                    <code>"Create a flat-style icon set of 5 icons representing: AI tutoring, automated grading, personalized learning paths, virtual classrooms, and student analytics. Use a cohesive color palette of blue and purple on transparent background."</code>
+                                </div>
+                                <div class="prompt-item-box">
+                                    <span class="prompt-label">Prompt 2:</span>
+                                    <code>"Generate a futuristic illustration of a student using AI-powered holographic interface in a modern classroom. Isometric style, vibrant colors, no text."</code>
+                                </div>
+                            </div>
+                            <h4>Cách chỉnh sửa</h4>
+                            <p>Sau khi tạo, tôi đã <strong>chỉnh sửa màu sắc</strong> bằng Photoshop để thống nhất palette, <strong>cắt ghép</strong> các icon riêng lẻ, và <strong>thay đổi bố cục</strong> để phù hợp với layout infographic. Khoảng <strong>30%</strong> hình ảnh cuối cùng là do tôi tự chỉnh sửa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Tool 3: Canva AI -->
+            <div class="tool-section">
+                <div class="tool-card glass-card">
+                    <div class="tool-header-row">
+                        <div class="tool-icon-wrapper canva-bg">
+                            <span>🖌️</span>
+                        </div>
+                        <div>
+                            <div class="tool-badge canva">Công cụ AI hỗ trợ thiết kế</div>
+                            <h3>Canva AI (Magic Design)</h3>
+                        </div>
+                        <div class="tool-number-bg">03</div>
+                    </div>
+                    <div class="tool-body">
+                        <div class="tool-image-col">
+                            <img src="images/design_tool.png" alt="Canva AI">
+                        </div>
+                        <div class="tool-info-col">
+                            <h4>Mục đích sử dụng</h4>
+                            <p>Thiết kế layout infographic, tạo bố cục chuyên nghiệp, sử dụng Magic Design và Magic Write để tối ưu trình bày.</p>
+                            <h4>Tính năng AI đã sử dụng</h4>
+                            <div class="feature-list">
+                                <div class="feature-item">
+                                    <span class="feature-dot canva-dot"></span>
+                                    <div>
+                                        <strong>Magic Design:</strong> Tự động gợi ý layout từ nội dung đã nhập, tôi chọn template phù hợp nhất rồi tùy chỉnh.
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-dot canva-dot"></span>
+                                    <div>
+                                        <strong>Magic Write:</strong> Gợi ý viết lại tiêu đề ngắn gọn hơn để fit vào khung thiết kế.
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-dot canva-dot"></span>
+                                    <div>
+                                        <strong>Background Remover:</strong> Xóa nền các icon DALL-E tạo ra để ghép vào infographic.
+                                    </div>
+                                </div>
+                            </div>
+                            <h4>Cách tích hợp</h4>
+                            <p>Tôi đã <strong>tự tay sắp xếp lại toàn bộ layout</strong> thay vì dùng nguyên template Canva AI gợi ý. Phần đóng góp cá nhân trong thiết kế chiếm khoảng <strong>60%</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Creative Process Section -->
+    <section class="section" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🔄 Phần 2</span>
+                <h2 class="section-title">Quá Trình <span class="gradient-text">Sáng Tạo & Tích Hợp</span></h2>
+                <p class="section-desc">Các bước tích hợp đầu ra AI với đóng góp sáng tạo cá nhân để tạo ra sản phẩm cuối cùng.</p>
+            </div>
+            <!-- Timeline -->
+            <div class="process-timeline">
+                <div class="timeline-item glass-card">
+                    <div class="timeline-step">1</div>
+                    <div class="timeline-content">
+                        <h4>📝 Nghiên cứu & Lên ý tưởng</h4>
+                        <div class="timeline-tags">
+                            <span class="t-tag gemini">Gemini</span>
+                            <span class="t-tag personal">Cá nhân</span>
+                        </div>
+                        <p>Dùng Gemini để brainstorm ý tưởng, sau đó tự chọn lọc và xây dựng dàn ý 5 phần chính cho infographic. <strong>Đóng góp AI: 60% — Cá nhân: 40%.</strong></p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-step">2</div>
+                    <div class="timeline-content">
+                        <h4>✍️ Viết nội dung</h4>
+                        <div class="timeline-tags">
+                            <span class="t-tag gemini">Gemini</span>
+                            <span class="t-tag personal">Cá nhân</span>
+                        </div>
+                        <p>Gemini tạo bản nháp nội dung, tôi chỉnh sửa 40%: rút gọn, thay số liệu chính xác, viết lại tiêu đề phù hợp hơn. <strong>Đóng góp AI: 60% — Cá nhân: 40%.</strong></p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-step">3</div>
+                    <div class="timeline-content">
+                        <h4>🎨 Tạo hình ảnh minh họa</h4>
+                        <div class="timeline-tags">
+                            <span class="t-tag dalle">DALL-E 3</span>
+                            <span class="t-tag personal">Cá nhân</span>
+                        </div>
+                        <p>DALL-E tạo icon set và minh họa, tôi chỉnh sửa màu sắc, cắt ghép và điều chỉnh để phù hợp bố cục. <strong>Đóng góp AI: 70% — Cá nhân: 30%.</strong></p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-step">4</div>
+                    <div class="timeline-content">
+                        <h4>🖌️ Thiết kế layout</h4>
+                        <div class="timeline-tags">
+                            <span class="t-tag canva">Canva AI</span>
+                            <span class="t-tag personal">Cá nhân</span>
+                        </div>
+                        <p>Canva AI gợi ý template, tôi tự tay sắp xếp lại toàn bộ layout, chọn font, màu sắc và bố cục. <strong>Đóng góp AI: 40% — Cá nhân: 60%.</strong></p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-step">5</div>
+                    <div class="timeline-content">
+                        <h4>✅ Hoàn thiện & Review</h4>
+                        <div class="timeline-tags">
+                            <span class="t-tag personal">100% Cá nhân</span>
+                        </div>
+                        <p>Rà soát toàn bộ sản phẩm, kiểm tra chính tả, đảm bảo tính nhất quán về mặt hình ảnh và nội dung. Xuất file cuối cùng. <strong>Đóng góp: 100% cá nhân.</strong></p>
+                    </div>
+                </div>
+            </div>
+            <!-- Contribution Chart -->
+            <div class="contribution-card glass-card">
+                <h3>📊 Tỷ lệ đóng góp tổng thể</h3>
+                <div class="contribution-bars">
+                    <div class="contrib-row">
+                        <span class="contrib-label">AI tạo sinh</span>
+                        <div class="contrib-bar-wrapper">
+                            <div class="contrib-bar ai-bar" style="width: 45%;">
+                                <span>45%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contrib-row">
+                        <span class="contrib-label">Đóng góp cá nhân</span>
+                        <div class="contrib-bar-wrapper">
+                            <div class="contrib-bar personal-bar" style="width: 55%;">
+                                <span>55%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="contrib-note">✅ Sản phẩm đạt tỷ lệ đóng góp cá nhân <strong>trên 50%</strong> — phù hợp tiêu chí Mức 4 của rubric.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Comparison Section -->
+    <section class="section section-dark" id="comparison">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">⚖️ Phần 3</span>
+                <h2 class="section-title">So Sánh & <span class="gradient-text">Phân Tích Công Cụ</span></h2>
+                <p class="section-desc">Đánh giá chi tiết điểm mạnh, điểm yếu và hiệu quả của từng công cụ AI trong dự án.</p>
+            </div>
+            <div class="comparison-image">
+                <img src="images/comparison.png" alt="So sánh công cụ AI">
+            </div>
+            <div class="comparison-table-wrapper glass-card">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Tiêu chí</th>
+                            <th><span class="th-badge gemini">Google Gemini</span></th>
+                            <th><span class="th-badge dalle">DALL-E 3</span></th>
+                            <th><span class="th-badge canva">Canva AI</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Chức năng chính</strong></td>
+                            <td>Tạo văn bản, nghiên cứu</td>
+                            <td>Tạo hình ảnh từ mô tả</td>
+                            <td>Thiết kế layout, template</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tốc độ</strong></td>
+                            <td><span class="rate rate-high">⚡ Rất nhanh</span></td>
+                            <td><span class="rate rate-mid">🔄 Trung bình</span></td>
+                            <td><span class="rate rate-high">⚡ Nhanh</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Chất lượng đầu ra</strong></td>
+                            <td><span class="rate rate-high">🌟 Cao</span></td>
+                            <td><span class="rate rate-high">🌟 Cao</span></td>
+                            <td><span class="rate rate-mid">✅ Khá</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cần chỉnh sửa</strong></td>
+                            <td>~40% nội dung</td>
+                            <td>~30% hình ảnh</td>
+                            <td>~60% layout</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Điểm mạnh</strong></td>
+                            <td>Nội dung có cấu trúc, đa ngôn ngữ, phản hồi nhanh</td>
+                            <td>Hình ảnh sáng tạo, phong cách đa dạng, chi tiết cao</td>
+                            <td>Giao diện trực quan, nhiều template, dễ sử dụng</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Điểm yếu</strong></td>
+                            <td>Số liệu đôi khi không chính xác, nội dung hơi dàn trải</td>
+                            <td>Khó kiểm soát chi tiết, text trong ảnh bị lỗi</td>
+                            <td>AI gợi ý template khá chung chung, thiếu sáng tạo đột phá</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Đánh giá chung</strong></td>
+                            <td><span class="stars">★★★★★</span></td>
+                            <td><span class="stars">★★★★☆</span></td>
+                            <td><span class="stars">★★★★☆</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- Detailed Analysis -->
+            <div class="analysis-cards">
+                <div class="analysis-item glass-card">
+                    <div class="analysis-icon good-icon">✅</div>
+                    <h4>AI làm tốt</h4>
+                    <ul>
+                        <li><strong>Tạo bản nháp nhanh:</strong> Gemini tạo dàn ý 5 phần trong chưa đầy 30 giây, tiết kiệm 2-3 giờ nghiên cứu.</li>
+                        <li><strong>Đa dạng hình ảnh:</strong> DALL-E tạo nhiều phong cách khác nhau (flat, isometric, realistic) chỉ bằng cách thay đổi prompt.</li>
+                        <li><strong>Gợi ý layout:</strong> Canva AI đề xuất bố cục phù hợp với nội dung, giúp người mới bắt đầu nhanh hơn.</li>
+                        <li><strong>Tính nhất quán:</strong> Khi yêu cầu cụ thể về color palette, DALL-E tạo icon set đồng nhất về phong cách.</li>
+                    </ul>
+                </div>
+                <div class="analysis-item glass-card">
+                    <div class="analysis-icon bad-icon">⚠️</div>
+                    <h4>AI còn hạn chế</h4>
+                    <ul>
+                        <li><strong>Số liệu thiếu chính xác:</strong> Gemini đưa ra số liệu "47% sinh viên sử dụng AI" nhưng không dẫn nguồn — tôi phải tự tra cứu.</li>
+                        <li><strong>Text trong ảnh:</strong> DALL-E không thể tạo chữ tiếng Việt chính xác trong hình ảnh, buộc phải thêm text thủ công.</li>
+                        <li><strong>Thiếu sáng tạo đột phá:</strong> Canva AI gợi ý template khá "an toàn", không có yếu tố bất ngờ hay sáng tạo.</li>
+                        <li><strong>Phụ thuộc prompt:</strong> Chất lượng đầu ra phụ thuộc rất lớn vào kỹ năng viết prompt của người dùng.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- AI Role Analysis Section -->
+    <section class="section" id="analysis">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🔍 Phần 4</span>
+                <h2 class="section-title">Phân Tích <span class="gradient-text">Vai Trò Của AI</span></h2>
+                <p class="section-desc">Nhận định về cách AI thay đổi quy trình sáng tạo và các vấn đề đạo đức cần cân nhắc.</p>
+            </div>
+            <div class="role-grid">
+                <!-- How AI Changed Creative Process -->
+                <div class="role-card glass-card">
+                    <div class="role-header">
+                        <span class="role-icon">🔄</span>
+                        <h3>Cách AI thay đổi quy trình sáng tạo</h3>
+                    </div>
+                    <div class="role-body">
+                        <p>AI đã biến đổi hoàn toàn quy trình sáng tạo nội dung của tôi. Trước đây, việc tạo một infographic mất khoảng <strong>3-4 ngày</strong>: 1 ngày nghiên cứu, 1 ngày viết nội dung, 1-2 ngày thiết kế. Với sự hỗ trợ của AI, toàn bộ quá trình chỉ còn <strong>1-1.5 ngày</strong> — tiết kiệm khoảng <strong>60% thời gian</strong>.</p>
+                        <p>Tuy nhiên, điều quan trọng nhất mà tôi nhận ra là AI <strong>không thay thế</strong> mà <strong>thay đổi vai trò</strong> của người sáng tạo. Thay vì bắt đầu từ trang giấy trắng, tôi chuyển sang vai trò <strong>"biên tập viên"</strong> và <strong>"đạo diễn sáng tạo"</strong> — người đánh giá, chọn lọc và tinh chỉnh đầu ra AI để đạt chất lượng mong muốn. Kỹ năng viết prompt trở thành năng lực cốt lõi mới.</p>
+                    </div>
+                </div>
+                <!-- Ethics -->
+                <div class="role-card glass-card ethics-card">
+                    <div class="role-header">
+                        <span class="role-icon">⚖️</span>
+                        <h3>Các vấn đề đạo đức cần cân nhắc</h3>
+                    </div>
+                    <div class="ethics-image">
+                        <img src="images/ethics.png" alt="AI Ethics">
+                    </div>
+                    <div class="role-body">
+                        <div class="ethics-item">
+                            <div class="ethics-number">1</div>
+                            <div>
+                                <h5>Tính minh bạch (Transparency)</h5>
+                                <p>Khi nộp sản phẩm có sử dụng AI, sinh viên <strong>cần khai báo rõ ràng</strong> mức độ và phạm vi sử dụng AI. Tôi đã ghi nhận chi tiết tỷ lệ đóng góp AI vs. cá nhân trong báo cáo này.</p>
+                            </div>
+                        </div>
+                        <div class="ethics-item">
+                            <div class="ethics-number">2</div>
+                            <div>
+                                <h5>Bản quyền & Sở hữu trí tuệ</h5>
+                                <p>Hình ảnh DALL-E tạo ra có thể vô tình giống với tác phẩm đã tồn tại. Cần <strong>kiểm tra kỹ</strong> và không sử dụng AI để sao chép phong cách của nghệ sĩ cụ thể.</p>
+                            </div>
+                        </div>
+                        <div class="ethics-item">
+                            <div class="ethics-number">3</div>
+                            <div>
+                                <h5>Phụ thuộc quá mức (Over-reliance)</h5>
+                                <p>Nguy cơ sinh viên <strong>mất dần khả năng tư duy độc lập</strong> và sáng tạo gốc nếu phụ thuộc hoàn toàn vào AI. Cần duy trì sự cân bằng giữa AI hỗ trợ và nỗ lực cá nhân.</p>
+                            </div>
+                        </div>
+                        <div class="ethics-item">
+                            <div class="ethics-number">4</div>
+                            <div>
+                                <h5>Độ chính xác thông tin</h5>
+                                <p>AI có thể tạo ra thông tin sai lệch (hallucination). Người dùng <strong>luôn phải kiểm chứng</strong> mọi dữ kiện, số liệu mà AI đưa ra trước khi sử dụng.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Stats -->
+            <div class="stats-grid">
+                <div class="stat-card glass-card">
+                    <div class="stat-number" data-target="60">0</div>
+                    <div class="stat-unit">%</div>
+                    <div class="stat-label">Thời gian tiết kiệm</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-number" data-target="3">0</div>
+                    <div class="stat-unit">công cụ</div>
+                    <div class="stat-label">AI tạo sinh sử dụng</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-number" data-target="55">0</div>
+                    <div class="stat-unit">%</div>
+                    <div class="stat-label">Đóng góp cá nhân</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-unit">prompt</div>
+                    <div class="stat-label">Prompt chính đã dùng</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Conclusion Section -->
+    <section class="section section-dark" id="conclusion">
+        <div class="container">
+            <div class="conclusion-card glass-card">
+                <div class="conclusion-icon">🎓</div>
+                <h2>Kết Luận</h2>
+                <div class="conclusion-divider"></div>
+                <p class="conclusion-text">
+                    Dự án này đã chứng minh rằng AI tạo sinh là một <strong>công cụ hỗ trợ mạnh mẽ</strong> trong sáng tạo nội dung số, giúp tiết kiệm <span class="highlight-number">60%</span> thời gian và nâng cao chất lượng sản phẩm. Tuy nhiên, AI <strong>không thay thế</strong> mà <strong>bổ trợ</strong> cho sự sáng tạo của con người.
+                </p>
+                <div class="conclusion-lesson glass-card">
+                    <div class="lesson-icon">💡</div>
+                    <div class="lesson-content">
+                        <h4>Bài học then chốt</h4>
+                        <p>Chìa khóa thành công nằm ở <strong>kỹ năng viết prompt hiệu quả</strong>, <strong>khả năng đánh giá và chỉnh sửa đầu ra AI</strong>, và <strong>sự minh bạch trong việc khai báo sử dụng AI</strong>. Người sáng tạo cần chuyển từ vai trò "tác giả duy nhất" sang "đạo diễn sáng tạo" — biết cách điều khiển và tích hợp AI một cách thông minh.</p>
+                    </div>
+                </div>
+                <div class="conclusion-highlights">
+                    <div class="highlight-item">
+                        <div class="highlight-icon">💬</div>
+                        <span>Gemini tạo nội dung nhanh & chất lượng</span>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">🎨</div>
+                        <span>DALL-E 3 tạo hình ảnh sáng tạo</span>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">🖌️</div>
+                        <span>Canva AI thiết kế trực quan</span>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">⚖️</div>
+                        <span>Đạo đức AI cần được coi trọng</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <span class="logo-icon">✨</span>
+                        <span class="logo-text">AI<span class="accent">Create</span></span>
+                    </div>
+                    <p>Báo cáo thực hiện bởi Ngô Tuấn Minh</p>
+                    <p>Khoa FATE — Trường Đại học Việt Nhật (VJU)</p>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">© 2025 Ngô Tuấn Minh | Trường Đại học Việt Nhật (VJU). Mọi quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+    <button class="back-to-top" id="backToTop" aria-label="Quay lại đầu trang">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Báo cáo: Ứng dụng công cụ AI tạo sinh để hỗ trợ sáng tạo nội dung số - Ngô Tuấn Minh - VJU">
+    <title>Báo Cáo: Ứng Dụng AI Tạo Sinh Trong Sáng Tạo Nội Dung | Ngô Tuấn Minh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">AI<span class="accent">Create</span></span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active">Trang chủ</a>
+                <a href="#overview" class="nav-link">Tổng quan</a>
+                <a href="#tools" class="nav-link">Công cụ AI</a>
+                <a href="#process" class="nav-link">Quá trình</a>
+                <a href="#comparison" class="nav-link">So sánh</a>
+                <a href="#analysis" class="nav-link">Phân tích</a>
+                <a href="#conclusion" class="nav-link">Kết luận</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="badge-dot"></span>
+                Khoa FATE — Trường Đại học Việt Nhật (VJU)
+            </div>
+            <h1 class="hero-title animate-fade-in-up">
+                Ứng Dụng
+                <span class="gradient-text">AI Tạo Sinh</span>
+                Trong Sáng Tạo Nội Dung Số
+            </h1>
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                Khai thác sức mạnh của <em>3 công cụ AI</em> — từ tạo văn bản, tạo hình ảnh đến hỗ trợ thiết kế — để xây dựng một Infographic hoàn chỉnh về chủ đề <em>"AI trong Giáo dục"</em>.
+            </p>
+            <div class="hero-meta animate-fade-in-up delay-2">
+                <div class="meta-item">
+                    <span class="meta-icon">👤</span>
+                    <div>
+                        <span class="meta-label">Sinh viên</span>
+                        <span class="meta-value">Ngô Tuấn Minh</span>
+                    </div>
+                </div>
+                <div class="meta-divider"></div>
+                <div class="meta-item">
+                    <span class="meta-icon">🏫</span>
+                    <div>
+                        <span class="meta-label">Trường</span>
+                        <span class="meta-value">Đại học Việt Nhật (VJU)</span>
+                    </div>
+                </div>
+                <div class="meta-divider"></div>
+                <div class="meta-item">
+                    <span class="meta-icon">🎨</span>
+                    <div>
+                        <span class="meta-label">Dự án</span>
+                        <span class="meta-value">Infographic AI & Giáo dục</span>
+                    </div>
+                </div>
+            </div>
+            <a href="#tools" class="hero-cta animate-fade-in-up delay-3">
+                <span>Khám Phá Ngay</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+        </div>
+        <div class="hero-image animate-fade-in delay-2">
+            <img src="images/hero.png" alt="AI Creative Content">
+            <div class="hero-image-glow"></div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            <span>Cuộn xuống</span>
+        </div>
+    </section>
+    <!-- Overview Section -->
+    <section class="section" id="overview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">📌 Tổng quan</span>
+                <h2 class="section-title">Giới Thiệu <span class="gradient-text">Dự Án</span></h2>
+                <p class="section-desc">Sử dụng AI tạo sinh để xây dựng Infographic chuyên nghiệp về chủ đề "Trí tuệ nhân tạo trong Giáo dục".</p>
+            </div>
+            <div class="overview-grid">
+                <div class="overview-card glass-card">
+                    <div class="overview-icon">🎯</div>
+                    <h3>Mục tiêu</h3>
+                    <p>Thành thạo sử dụng các công cụ AI tạo sinh để hỗ trợ quá trình sáng tạo nội dung số, kết hợp hài hòa giữa AI và đóng góp cá nhân.</p>
+                </div>
+                <div class="overview-card glass-card">
+                    <div class="overview-icon">🎨</div>
+                    <h3>Sản phẩm</h3>
+                    <p>Một Infographic hoàn chỉnh về "AI trong Giáo dục" — được tạo bởi sự kết hợp của 3 công cụ AI tạo sinh khác nhau.</p>
+                </div>
+                <div class="overview-card glass-card">
+                    <div class="overview-icon">🛠️</div>
+                    <h3>Công cụ sử dụng</h3>
+                    <p><strong>Google Gemini</strong> (tạo văn bản), <strong>DALL-E 3</strong> (tạo hình ảnh), <strong>Canva AI</strong> (hỗ trợ thiết kế) — 3/3 nhóm công cụ yêu cầu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- AI Tools Section -->
+    <section class="section section-dark" id="tools">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🤖 Phần 1</span>
+                <h2 class="section-title">3 Công Cụ <span class="gradient-text">AI Tạo Sinh</span></h2>
+                <p class="section-desc">Chi tiết cách sử dụng từng công cụ AI, các prompt đã dùng và kết quả nhận được.</p>
+            </div>
+            <!-- Tool 1: Google Gemini -->
+            <div class="tool-section">
+                <div class="tool-card glass-card">
+                    <div class="tool-header-row">
+                        <div class="tool-icon-wrapper gemini-bg">
+                            <span>💬</span>
+                        </div>
+                        <div>
+                            <div class="tool-badge gemini">Công cụ AI tạo văn bản</div>
+                            <h3>Google Gemini</h3>
+                        </div>
+                        <div class="tool-number-bg">01</div>
+                    </div>
+                    <div class="tool-body">
+                        <div class="tool-image-col">
+                            <img src="images/text_gen.png" alt="Google Gemini">
+                        </div>
+                        <div class="tool-info-col">
+                            <h4>Mục đích sử dụng</h4>
+                            <p>Nghiên cứu nội dung, tạo dàn ý Infographic, viết tiêu đề và mô tả ngắn gọn cho từng phần.</p>
+                            <h4>Prompt đã sử dụng</h4>
+                            <div class="prompt-block">
+                                <div class="prompt-item-box">
+                                    <span class="prompt-label">Prompt 1:</span>
+                                    <code>"Với vai trò chuyên gia giáo dục, hãy liệt kê 5 ứng dụng quan trọng nhất của AI trong giáo dục hiện đại. Mỗi ứng dụng gồm: tiêu đề ngắn (dưới 5 từ), mô tả 1-2 câu, và một số liệu thống kê minh họa."</code>
+                                </div>
+                                <div class="prompt-item-box">
+                                    <span class="prompt-label">Prompt 2:</span>
+                                    <code>"Hãy viết một đoạn mở đầu hấp dẫn (50-70 từ) cho infographic về 'AI trong Giáo dục', nhấn mạnh tầm quan trọng và xu hướng tương lai."</code>
+                                </div>
+                                <div class="prompt-item-box">
+                                    <span class="prompt-label">Prompt 3:</span>
+                                    <code>"Tạo 3 câu trích dẫn (quote) ấn tượng về AI và giáo dục, mỗi câu dưới 15 từ, phù hợp để đặt trên infographic."</code>
+                                </div>
+                            </div>
+                            <h4>Cách chỉnh sửa</h4>
+                            <p>Tôi đã chỉnh sửa khoảng <strong>40%</strong> nội dung Gemini tạo ra: rút gọn các mô tả dài, thay thế số liệu bằng nguồn đáng tin cậy hơn, và viết lại tiêu đề cho phù hợp với phong cách thiết kế.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Tool 2: DALL-E 3 -->
+            <div class="tool-section">
+                <div class="tool-card glass-card">
+                    <div class="tool-header-row">
+                        <div class="tool-icon-wrapper dalle-bg">
+                            <span>🎨</span>
+                        </div>
+                        <div>
+                            <div class="tool-badge dalle">Công cụ AI tạo hình ảnh</div>
+                            <h3>DALL-E 3 (qua ChatGPT)</h3>
+                        </div>
+                        <div class="tool-number-bg">02</div>
+                    </div>
+                    <div class="tool-body">
+                        <div class="tool-image-col">
+                            <img src="images/image_gen.png" alt="DALL-E 3">
+                        </div>
+                        <div class="tool-info-col">
+                            <h4>Mục đích sử dụng</h4>
+                            <p>Tạo các hình ảnh minh họa icon-style và hình nền cho infographic, đảm bảo phong cách đồng nhất.</p>
+                            <h4>Prompt đã sử dụng</h4>
+                            <div class="prompt-block">
+                                <div class="prompt-item-box">
+                                    <span class="prompt-label">Prompt 1:</span>
+                                    <code>"Create a flat-style icon set of 5 icons representing: AI tutoring, automated grading, personalized learning paths, virtual classrooms, and student analytics. Use a cohesive color palette of blue and purple on transparent background."</code>
+                                </div>
+                                <div class="prompt-item-box">
+                                    <span class="prompt-label">Prompt 2:</span>
+                                    <code>"Generate a futuristic illustration of a student using AI-powered holographic interface in a modern classroom. Isometric style, vibrant colors, no text."</code>
+                                </div>
+                            </div>
+                            <h4>Cách chỉnh sửa</h4>
+                            <p>Sau khi tạo, tôi đã <strong>chỉnh sửa màu sắc</strong> bằng Photoshop để thống nhất palette, <strong>cắt ghép</strong> các icon riêng lẻ, và <strong>thay đổi bố cục</strong> để phù hợp với layout infographic. Khoảng <strong>30%</strong> hình ảnh cuối cùng là do tôi tự chỉnh sửa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Tool 3: Canva AI -->
+            <div class="tool-section">
+                <div class="tool-card glass-card">
+                    <div class="tool-header-row">
+                        <div class="tool-icon-wrapper canva-bg">
+                            <span>🖌️</span>
+                        </div>
+                        <div>
+                            <div class="tool-badge canva">Công cụ AI hỗ trợ thiết kế</div>
+                            <h3>Canva AI (Magic Design)</h3>
+                        </div>
+                        <div class="tool-number-bg">03</div>
+                    </div>
+                    <div class="tool-body">
+                        <div class="tool-image-col">
+                            <img src="images/design_tool.png" alt="Canva AI">
+                        </div>
+                        <div class="tool-info-col">
+                            <h4>Mục đích sử dụng</h4>
+                            <p>Thiết kế layout infographic, tạo bố cục chuyên nghiệp, sử dụng Magic Design và Magic Write để tối ưu trình bày.</p>
+                            <h4>Tính năng AI đã sử dụng</h4>
+                            <div class="feature-list">
+                                <div class="feature-item">
+                                    <span class="feature-dot canva-dot"></span>
+                                    <div>
+                                        <strong>Magic Design:</strong> Tự động gợi ý layout từ nội dung đã nhập, tôi chọn template phù hợp nhất rồi tùy chỉnh.
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-dot canva-dot"></span>
+                                    <div>
+                                        <strong>Magic Write:</strong> Gợi ý viết lại tiêu đề ngắn gọn hơn để fit vào khung thiết kế.
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-dot canva-dot"></span>
+                                    <div>
+                                        <strong>Background Remover:</strong> Xóa nền các icon DALL-E tạo ra để ghép vào infographic.
+                                    </div>
+                                </div>
+                            </div>
+                            <h4>Cách tích hợp</h4>
+                            <p>Tôi đã <strong>tự tay sắp xếp lại toàn bộ layout</strong> thay vì dùng nguyên template Canva AI gợi ý. Phần đóng góp cá nhân trong thiết kế chiếm khoảng <strong>60%</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Creative Process Section -->
+    <section class="section" id="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🔄 Phần 2</span>
+                <h2 class="section-title">Quá Trình <span class="gradient-text">Sáng Tạo & Tích Hợp</span></h2>
+                <p class="section-desc">Các bước tích hợp đầu ra AI với đóng góp sáng tạo cá nhân để tạo ra sản phẩm cuối cùng.</p>
+            </div>
+            <!-- Timeline -->
+            <div class="process-timeline">
+                <div class="timeline-item glass-card">
+                    <div class="timeline-step">1</div>
+                    <div class="timeline-content">
+                        <h4>📝 Nghiên cứu & Lên ý tưởng</h4>
+                        <div class="timeline-tags">
+                            <span class="t-tag gemini">Gemini</span>
+                            <span class="t-tag personal">Cá nhân</span>
+                        </div>
+                        <p>Dùng Gemini để brainstorm ý tưởng, sau đó tự chọn lọc và xây dựng dàn ý 5 phần chính cho infographic. <strong>Đóng góp AI: 60% — Cá nhân: 40%.</strong></p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-step">2</div>
+                    <div class="timeline-content">
+                        <h4>✍️ Viết nội dung</h4>
+                        <div class="timeline-tags">
+                            <span class="t-tag gemini">Gemini</span>
+                            <span class="t-tag personal">Cá nhân</span>
+                        </div>
+                        <p>Gemini tạo bản nháp nội dung, tôi chỉnh sửa 40%: rút gọn, thay số liệu chính xác, viết lại tiêu đề phù hợp hơn. <strong>Đóng góp AI: 60% — Cá nhân: 40%.</strong></p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-step">3</div>
+                    <div class="timeline-content">
+                        <h4>🎨 Tạo hình ảnh minh họa</h4>
+                        <div class="timeline-tags">
+                            <span class="t-tag dalle">DALL-E 3</span>
+                            <span class="t-tag personal">Cá nhân</span>
+                        </div>
+                        <p>DALL-E tạo icon set và minh họa, tôi chỉnh sửa màu sắc, cắt ghép và điều chỉnh để phù hợp bố cục. <strong>Đóng góp AI: 70% — Cá nhân: 30%.</strong></p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-step">4</div>
+                    <div class="timeline-content">
+                        <h4>🖌️ Thiết kế layout</h4>
+                        <div class="timeline-tags">
+                            <span class="t-tag canva">Canva AI</span>
+                            <span class="t-tag personal">Cá nhân</span>
+                        </div>
+                        <p>Canva AI gợi ý template, tôi tự tay sắp xếp lại toàn bộ layout, chọn font, màu sắc và bố cục. <strong>Đóng góp AI: 40% — Cá nhân: 60%.</strong></p>
+                    </div>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-step">5</div>
+                    <div class="timeline-content">
+                        <h4>✅ Hoàn thiện & Review</h4>
+                        <div class="timeline-tags">
+                            <span class="t-tag personal">100% Cá nhân</span>
+                        </div>
+                        <p>Rà soát toàn bộ sản phẩm, kiểm tra chính tả, đảm bảo tính nhất quán về mặt hình ảnh và nội dung. Xuất file cuối cùng. <strong>Đóng góp: 100% cá nhân.</strong></p>
+                    </div>
+                </div>
+            </div>
+            <!-- Contribution Chart -->
+            <div class="contribution-card glass-card">
+                <h3>📊 Tỷ lệ đóng góp tổng thể</h3>
+                <div class="contribution-bars">
+                    <div class="contrib-row">
+                        <span class="contrib-label">AI tạo sinh</span>
+                        <div class="contrib-bar-wrapper">
+                            <div class="contrib-bar ai-bar" style="width: 45%;">
+                                <span>45%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contrib-row">
+                        <span class="contrib-label">Đóng góp cá nhân</span>
+                        <div class="contrib-bar-wrapper">
+                            <div class="contrib-bar personal-bar" style="width: 55%;">
+                                <span>55%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="contrib-note">✅ Sản phẩm đạt tỷ lệ đóng góp cá nhân <strong>trên 50%</strong> — phù hợp tiêu chí Mức 4 của rubric.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Comparison Section -->
+    <section class="section section-dark" id="comparison">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">⚖️ Phần 3</span>
+                <h2 class="section-title">So Sánh & <span class="gradient-text">Phân Tích Công Cụ</span></h2>
+                <p class="section-desc">Đánh giá chi tiết điểm mạnh, điểm yếu và hiệu quả của từng công cụ AI trong dự án.</p>
+            </div>
+            <div class="comparison-image">
+                <img src="images/comparison.png" alt="So sánh công cụ AI">
+            </div>
+            <div class="comparison-table-wrapper glass-card">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Tiêu chí</th>
+                            <th><span class="th-badge gemini">Google Gemini</span></th>
+                            <th><span class="th-badge dalle">DALL-E 3</span></th>
+                            <th><span class="th-badge canva">Canva AI</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Chức năng chính</strong></td>
+                            <td>Tạo văn bản, nghiên cứu</td>
+                            <td>Tạo hình ảnh từ mô tả</td>
+                            <td>Thiết kế layout, template</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tốc độ</strong></td>
+                            <td><span class="rate rate-high">⚡ Rất nhanh</span></td>
+                            <td><span class="rate rate-mid">🔄 Trung bình</span></td>
+                            <td><span class="rate rate-high">⚡ Nhanh</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Chất lượng đầu ra</strong></td>
+                            <td><span class="rate rate-high">🌟 Cao</span></td>
+                            <td><span class="rate rate-high">🌟 Cao</span></td>
+                            <td><span class="rate rate-mid">✅ Khá</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cần chỉnh sửa</strong></td>
+                            <td>~40% nội dung</td>
+                            <td>~30% hình ảnh</td>
+                            <td>~60% layout</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Điểm mạnh</strong></td>
+                            <td>Nội dung có cấu trúc, đa ngôn ngữ, phản hồi nhanh</td>
+                            <td>Hình ảnh sáng tạo, phong cách đa dạng, chi tiết cao</td>
+                            <td>Giao diện trực quan, nhiều template, dễ sử dụng</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Điểm yếu</strong></td>
+                            <td>Số liệu đôi khi không chính xác, nội dung hơi dàn trải</td>
+                            <td>Khó kiểm soát chi tiết, text trong ảnh bị lỗi</td>
+                            <td>AI gợi ý template khá chung chung, thiếu sáng tạo đột phá</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Đánh giá chung</strong></td>
+                            <td><span class="stars">★★★★★</span></td>
+                            <td><span class="stars">★★★★☆</span></td>
+                            <td><span class="stars">★★★★☆</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!-- Detailed Analysis -->
+            <div class="analysis-cards">
+                <div class="analysis-item glass-card">
+                    <div class="analysis-icon good-icon">✅</div>
+                    <h4>AI làm tốt</h4>
+                    <ul>
+                        <li><strong>Tạo bản nháp nhanh:</strong> Gemini tạo dàn ý 5 phần trong chưa đầy 30 giây, tiết kiệm 2-3 giờ nghiên cứu.</li>
+                        <li><strong>Đa dạng hình ảnh:</strong> DALL-E tạo nhiều phong cách khác nhau (flat, isometric, realistic) chỉ bằng cách thay đổi prompt.</li>
+                        <li><strong>Gợi ý layout:</strong> Canva AI đề xuất bố cục phù hợp với nội dung, giúp người mới bắt đầu nhanh hơn.</li>
+                        <li><strong>Tính nhất quán:</strong> Khi yêu cầu cụ thể về color palette, DALL-E tạo icon set đồng nhất về phong cách.</li>
+                    </ul>
+                </div>
+                <div class="analysis-item glass-card">
+                    <div class="analysis-icon bad-icon">⚠️</div>
+                    <h4>AI còn hạn chế</h4>
+                    <ul>
+                        <li><strong>Số liệu thiếu chính xác:</strong> Gemini đưa ra số liệu "47% sinh viên sử dụng AI" nhưng không dẫn nguồn — tôi phải tự tra cứu.</li>
+                        <li><strong>Text trong ảnh:</strong> DALL-E không thể tạo chữ tiếng Việt chính xác trong hình ảnh, buộc phải thêm text thủ công.</li>
+                        <li><strong>Thiếu sáng tạo đột phá:</strong> Canva AI gợi ý template khá "an toàn", không có yếu tố bất ngờ hay sáng tạo.</li>
+                        <li><strong>Phụ thuộc prompt:</strong> Chất lượng đầu ra phụ thuộc rất lớn vào kỹ năng viết prompt của người dùng.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- AI Role Analysis Section -->
+    <section class="section" id="analysis">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🔍 Phần 4</span>
+                <h2 class="section-title">Phân Tích <span class="gradient-text">Vai Trò Của AI</span></h2>
+                <p class="section-desc">Nhận định về cách AI thay đổi quy trình sáng tạo và các vấn đề đạo đức cần cân nhắc.</p>
+            </div>
+            <div class="role-grid">
+                <!-- How AI Changed Creative Process -->
+                <div class="role-card glass-card">
+                    <div class="role-header">
+                        <span class="role-icon">🔄</span>
+                        <h3>Cách AI thay đổi quy trình sáng tạo</h3>
+                    </div>
+                    <div class="role-body">
+                        <p>AI đã biến đổi hoàn toàn quy trình sáng tạo nội dung của tôi. Trước đây, việc tạo một infographic mất khoảng <strong>3-4 ngày</strong>: 1 ngày nghiên cứu, 1 ngày viết nội dung, 1-2 ngày thiết kế. Với sự hỗ trợ của AI, toàn bộ quá trình chỉ còn <strong>1-1.5 ngày</strong> — tiết kiệm khoảng <strong>60% thời gian</strong>.</p>
+                        <p>Tuy nhiên, điều quan trọng nhất mà tôi nhận ra là AI <strong>không thay thế</strong> mà <strong>thay đổi vai trò</strong> của người sáng tạo. Thay vì bắt đầu từ trang giấy trắng, tôi chuyển sang vai trò <strong>"biên tập viên"</strong> và <strong>"đạo diễn sáng tạo"</strong> — người đánh giá, chọn lọc và tinh chỉnh đầu ra AI để đạt chất lượng mong muốn. Kỹ năng viết prompt trở thành năng lực cốt lõi mới.</p>
+                    </div>
+                </div>
+                <!-- Ethics -->
+                <div class="role-card glass-card ethics-card">
+                    <div class="role-header">
+                        <span class="role-icon">⚖️</span>
+                        <h3>Các vấn đề đạo đức cần cân nhắc</h3>
+                    </div>
+                    <div class="ethics-image">
+                        <img src="images/ethics.png" alt="AI Ethics">
+                    </div>
+                    <div class="role-body">
+                        <div class="ethics-item">
+                            <div class="ethics-number">1</div>
+                            <div>
+                                <h5>Tính minh bạch (Transparency)</h5>
+                                <p>Khi nộp sản phẩm có sử dụng AI, sinh viên <strong>cần khai báo rõ ràng</strong> mức độ và phạm vi sử dụng AI. Tôi đã ghi nhận chi tiết tỷ lệ đóng góp AI vs. cá nhân trong báo cáo này.</p>
+                            </div>
+                        </div>
+                        <div class="ethics-item">
+                            <div class="ethics-number">2</div>
+                            <div>
+                                <h5>Bản quyền & Sở hữu trí tuệ</h5>
+                                <p>Hình ảnh DALL-E tạo ra có thể vô tình giống với tác phẩm đã tồn tại. Cần <strong>kiểm tra kỹ</strong> và không sử dụng AI để sao chép phong cách của nghệ sĩ cụ thể.</p>
+                            </div>
+                        </div>
+                        <div class="ethics-item">
+                            <div class="ethics-number">3</div>
+                            <div>
+                                <h5>Phụ thuộc quá mức (Over-reliance)</h5>
+                                <p>Nguy cơ sinh viên <strong>mất dần khả năng tư duy độc lập</strong> và sáng tạo gốc nếu phụ thuộc hoàn toàn vào AI. Cần duy trì sự cân bằng giữa AI hỗ trợ và nỗ lực cá nhân.</p>
+                            </div>
+                        </div>
+                        <div class="ethics-item">
+                            <div class="ethics-number">4</div>
+                            <div>
+                                <h5>Độ chính xác thông tin</h5>
+                                <p>AI có thể tạo ra thông tin sai lệch (hallucination). Người dùng <strong>luôn phải kiểm chứng</strong> mọi dữ kiện, số liệu mà AI đưa ra trước khi sử dụng.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Stats -->
+            <div class="stats-grid">
+                <div class="stat-card glass-card">
+                    <div class="stat-number" data-target="60">0</div>
+                    <div class="stat-unit">%</div>
+                    <div class="stat-label">Thời gian tiết kiệm</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-number" data-target="3">0</div>
+                    <div class="stat-unit">công cụ</div>
+                    <div class="stat-label">AI tạo sinh sử dụng</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-number" data-target="55">0</div>
+                    <div class="stat-unit">%</div>
+                    <div class="stat-label">Đóng góp cá nhân</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-unit">prompt</div>
+                    <div class="stat-label">Prompt chính đã dùng</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Conclusion Section -->
+    <section class="section section-dark" id="conclusion">
+        <div class="container">
+            <div class="conclusion-card glass-card">
+                <div class="conclusion-icon">🎓</div>
+                <h2>Kết Luận</h2>
+                <div class="conclusion-divider"></div>
+                <p class="conclusion-text">
+                    Dự án này đã chứng minh rằng AI tạo sinh là một <strong>công cụ hỗ trợ mạnh mẽ</strong> trong sáng tạo nội dung số, giúp tiết kiệm <span class="highlight-number">60%</span> thời gian và nâng cao chất lượng sản phẩm. Tuy nhiên, AI <strong>không thay thế</strong> mà <strong>bổ trợ</strong> cho sự sáng tạo của con người.
+                </p>
+                <div class="conclusion-lesson glass-card">
+                    <div class="lesson-icon">💡</div>
+                    <div class="lesson-content">
+                        <h4>Bài học then chốt</h4>
+                        <p>Chìa khóa thành công nằm ở <strong>kỹ năng viết prompt hiệu quả</strong>, <strong>khả năng đánh giá và chỉnh sửa đầu ra AI</strong>, và <strong>sự minh bạch trong việc khai báo sử dụng AI</strong>. Người sáng tạo cần chuyển từ vai trò "tác giả duy nhất" sang "đạo diễn sáng tạo" — biết cách điều khiển và tích hợp AI một cách thông minh.</p>
+                    </div>
+                </div>
+                <div class="conclusion-highlights">
+                    <div class="highlight-item">
+                        <div class="highlight-icon">💬</div>
+                        <span>Gemini tạo nội dung nhanh & chất lượng</span>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">🎨</div>
+                        <span>DALL-E 3 tạo hình ảnh sáng tạo</span>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">🖌️</div>
+                        <span>Canva AI thiết kế trực quan</span>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">⚖️</div>
+                        <span>Đạo đức AI cần được coi trọng</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <span class="logo-icon">✨</span>
+                        <span class="logo-text">AI<span class="accent">Create</span></span>
+                    </div>
+                    <p>Báo cáo thực hiện bởi Ngô Tuấn Minh</p>
+                    <p>Khoa FATE — Trường Đại học Việt Nhật (VJU)</p>
+                </div>
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">© 2025 Ngô Tuấn Minh | Trường Đại học Việt Nhật (VJU). Mọi quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+    <button class="back-to-top" id="backToTop" aria-label="Quay lại đầu trang">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </button>
+    <script src="script.js"></script>
+</body>
+</html>
